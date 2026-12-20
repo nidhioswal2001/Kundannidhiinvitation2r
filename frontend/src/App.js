@@ -5,7 +5,7 @@ import Lenis from "lenis";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowUpRight, CalendarHeart, Camera, ChevronLeft, ChevronRight, Clock3, Heart, MapPin, Music2, Navigation, Pause, Send, Sparkles, X } from "lucide-react";
 
-const RSVP_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeN374Dj7i_I7C4b4m5gY6xZOC1QIRxYFLazZYM8Yr5Y3_v8w/viewform";
+const RSVP_FORM_URL = "https://forms.gle/NDrq5sWUV7D185CF6";
 const firstPhoto = "/images/first-photo.jpg";
 
 const logoUrl = "/images/logo.jpg";
@@ -47,10 +47,11 @@ const blessings = [
 const proposalPhoto = "/images/proposal-era.jpg";
 
 const photoSlots = [
-  { label: "Our first photo", num: "01", src: firstPhoto },
-  { label: "The proposal era", num: "02", src: proposalPhoto },
-  { label: "Golden hour, golden us", num: "03", src: "/images/golden-hour.jpg" },
-  { label: "A favourite memory", num: "04", src: "/images/favourite-memory.jpg" },
+  { label: "Our story, in pictures", num: "01", src: "/images/story-portrait.jpg" },
+  { label: "Our first photo", num: "02", src: firstPhoto },
+  { label: "The proposal era", num: "03", src: proposalPhoto },
+  { label: "Golden hour, golden us", num: "04", src: "/images/golden-hour.jpg" },
+  { label: "A favourite memory", num: "05", src: "/images/favourite-memory.jpg" },
 ];
 
 const Reveal = ({ children, className = "", delay = 0 }) => (
